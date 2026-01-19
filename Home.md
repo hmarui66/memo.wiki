@@ -4,10 +4,10 @@
 
 ## About me
 
-X: https://x.com/hmarui66
-bsky: https://bsky.app/profile/hmarui66.bsky.social
-sizu.me: https://sizu.me/hmarui66
-Zenn: https://zenn.dev/hmarui66
+- X: https://x.com/hmarui66
+- bsky: https://bsky.app/profile/hmarui66.bsky.social
+- sizu.me: https://sizu.me/hmarui66
+- Zenn: https://zenn.dev/hmarui66
 
 ## Projects
 
@@ -17,3 +17,4 @@ TBD
 
 ## 雑記
 
+TBD
