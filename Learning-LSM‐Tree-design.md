@@ -1,15 +1,11 @@
 # LSM-Tree デザインの学習シリーズ
 
 ## Purpose
-このページで何をやるか
 
-## Context
-前後の位置づけ
+LSM-Tree の速度感・設計空間・トレードオフを、実装と計測を通して高解像度で理解することを目的としている。
 
-## Content
-本文
+## シリーズ
+
+- [[01: Unordered MemTable + SSTable|Learning-LSM‐Tree-design:-01‐Unordered-MemTable---SSTable]]
 
 ## Notes
-補足・設計判断
-
----
