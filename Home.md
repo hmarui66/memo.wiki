@@ -11,9 +11,7 @@
 
 ## Projects
 
-### [[Learning-LSM‐Tree-design]]
-
-TBD
+- [[Learning-LSM‐Tree-design]]
 
 ## 雑記
 
