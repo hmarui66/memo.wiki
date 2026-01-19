@@ -1,4 +1,4 @@
-← [[Learning-LSM‐Tree-design:-Overview]] | [[TBD]]
+← [[Learning-LSM‐Tree-design]] | [[TBD]]
 
 # Unordered MemTable + SSTable
 
