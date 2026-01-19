@@ -13,6 +13,6 @@
 
 - [[LSM-Tree デザインの学習シリーズ|Learning-LSM‐Tree-design]]
 
-## 雑記
+## Misc
 
-TBD
+- [[雑記|Random-Notes]]
