@@ -11,7 +11,7 @@
 
 ## Projects
 
-- [[Learning-LSM‐Tree-design]]
+- [[LSM-Tree デザインの学習シリーズ|Learning-LSM‐Tree-design]]
 
 ## 雑記
 
