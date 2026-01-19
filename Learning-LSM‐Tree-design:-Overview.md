@@ -1,6 +1,4 @@
-← [[Prev-Page]] | [[Next-Page]]
-
-# LSM-Tree デザインの学習ゴール
+# LSM-Tree デザインの学習シリーズ
 
 ## Purpose
 このページで何をやるか
